@@ -1,0 +1,22 @@
+{
+  "segments": [
+    {
+      "type": "tts",
+      "voice_id": "tc_68257f68bc6e3c161ab5078d",
+      "model": "ssfm-v31",
+      "language": "kor",
+      "text": "점수를 읽을 때도 조심하세요. 코사인 유사도는 클수록, 코사인 거리는 작을수록 비슷하다는 뜻입니다.",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "toneup",
+        "emotion_intensity": 0.55
+      },
+      "output": {
+        "audio_format": "wav",
+        "audio_tempo": 1.05,
+        "audio_pitch": 0,
+        "target_lufs": -18
+      }
+    }
+  ]
+}

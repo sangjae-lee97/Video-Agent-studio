@@ -1,0 +1,210 @@
+[
+  {
+    "source_lines": [
+      1,
+      2
+    ],
+    "role": "opening_question",
+    "intended_focus_not_spoken_instruction": "훅: 12+30 → 42, 정말 계산했나",
+    "prompt": {
+      "emotion_type": "smart",
+      "previous_text": "",
+      "next_text": "언어 모델은 글을 만들 뿐입니다. 계산하겠다고 말해도, 계산 함수가 실행되진 않습니다.\n그래서 쓰는 게 툴 콜링입니다. 모델에게 도구의 이름과 입력 형식을 알려 주는 거죠."
+    }
+  },
+  {
+    "source_lines": [
+      3,
+      3
+    ],
+    "role": "clarification",
+    "intended_focus_not_spoken_instruction": "오해 정정: 말한다고 실행되지 않음",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1.0
+    }
+  },
+  {
+    "source_lines": [
+      4,
+      6
+    ],
+    "role": "explanation",
+    "intended_focus_not_spoken_instruction": "정체 공개: 툴 콜링, 주문서-주방 비유",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 0.8
+    }
+  },
+  {
+    "source_lines": [
+      7,
+      7
+    ],
+    "role": "safety_transition",
+    "intended_focus_not_spoken_instruction": "진짜 문제: 주문서를 믿어도 되나",
+    "prompt": {
+      "emotion_type": "smart",
+      "previous_text": "음식점으로 치면, 모델은 주문서를 씁니다. 도구는 애드 넘버스, 인자는 에이 십이, 비 삼십.\n요리는 주방, 파이썬 프로그램이 합니다. 함수를 실행해 사십이를 돌려주면, 모델이 그걸 받아 답하죠.",
+      "next_text": "프로그램은 먼저 허용 목록을 봅니다. 목록에 없는 파일 삭제 도구는, 요청이 와도 실행하지 않습니다.\n인자도 따집니다. 에이 자리에 트루가 오면, 제이슨 문법은 멀쩡해도 거부합니다. 파이썬에선 트루가 정수 검사를 통과할 수 있거든요."
+    }
+  },
+  {
+    "source_lines": [
+      8,
+      9
+    ],
+    "role": "response_measures",
+    "intended_focus_not_spoken_instruction": "허용 목록·인자 검증(true 거부)",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 0.8
+    }
+  },
+  {
+    "source_lines": [
+      10,
+      10
+    ],
+    "role": "clarification",
+    "intended_focus_not_spoken_instruction": "핵심 정의: 요청 vs 실행 책임",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1.0
+    }
+  },
+  {
+    "source_lines": [
+      11,
+      11
+    ],
+    "role": "safety_transition",
+    "intended_focus_not_spoken_instruction": "전환: 도구가 늘어나면",
+    "prompt": {
+      "emotion_type": "smart",
+      "previous_text": "인자도 따집니다. 에이 자리에 트루가 오면, 제이슨 문법은 멀쩡해도 거부합니다. 파이썬에선 트루가 정수 검사를 통과할 수 있거든요.\n요청은 모델이 해도, 실행과 검증의 책임은 프로그램에 있습니다.",
+      "next_text": "그래서 나온 게 엠씨피, 도구를 같은 규격으로 잇는 표준입니다. 툴 콜링을 대신하는 게 아니라, 연결 층을 하나 더하는 거죠.\nAI 앱인 호스트 안에서, 클라이언트가 서버에 도구 목록을 묻고 실행을 요청하죠."
+    }
+  },
+  {
+    "source_lines": [
+      12,
+      14
+    ],
+    "role": "explanation",
+    "intended_focus_not_spoken_instruction": "MCP 정의·구조·세 기능",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 0.8
+    }
+  },
+  {
+    "source_lines": [
+      15,
+      16
+    ],
+    "role": "clarification",
+    "intended_focus_not_spoken_instruction": "오해 정정 2개: MCP≠모델, 응답≠성공",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1.0
+    }
+  },
+  {
+    "source_lines": [
+      17,
+      17
+    ],
+    "role": "safety_transition",
+    "intended_focus_not_spoken_instruction": "전환: 검색 도구 안으로",
+    "prompt": {
+      "emotion_type": "smart",
+      "previous_text": "착각하기 쉬운 점! 엠씨피는 AI 모델이 아닙니다. 엠씨피로 통신해도, 모델 호출은 영 번일 수 있죠.\n응답이 왔다고 성공한 것도 아닙니다. 결과에 오류 표시가 붙으면, 그 작업은 실패죠.",
+      "next_text": "문서는 미리 조각내 임베딩해서 저장해 둡니다. 질문이 오면 질문만 벡터로 바꿔, 같은 공간에서 비교하죠.\n검색을 맡는 건 리트리버. 탑 케이를 삼으로 두면, 가까운 문서를 최대 세 개 가져옵니다."
+    }
+  },
+  {
+    "source_lines": [
+      18,
+      19
+    ],
+    "role": "explanation",
+    "intended_focus_not_spoken_instruction": "질의 임베딩·리트리버·k=3",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 0.8
+    }
+  },
+  {
+    "source_lines": [
+      20,
+      20
+    ],
+    "role": "balanced_comparison",
+    "intended_focus_not_spoken_instruction": "유사도↑ vs 거리↓ 양쪽 같은 강도",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "toneup",
+      "emotion_intensity": 0.55
+    }
+  },
+  {
+    "source_lines": [
+      21,
+      21
+    ],
+    "role": "safety_transition",
+    "intended_focus_not_spoken_instruction": "질문: 도메인 밖 질문",
+    "prompt": {
+      "emotion_type": "smart",
+      "previous_text": "검색을 맡는 건 리트리버. 탑 케이를 삼으로 두면, 가까운 문서를 최대 세 개 가져옵니다.\n이때 점수도 조심하세요. 코사인 유사도는 클수록, 코사인 거리는 작을수록 비슷하다는 뜻입니다.",
+      "next_text": "별도의 기준이 없다면, 그래도 문서가 돌아올 수 있습니다! 가진 자료 중 가까운 순서로 고르니까요.\n보통은 거리가 더 멀지만, 점수만으론 단정할 수 없습니다. 검색됐다고 근거가 생긴 건 아니죠."
+    }
+  },
+  {
+    "source_lines": [
+      22,
+      22
+    ],
+    "role": "key_result",
+    "intended_focus_not_spoken_instruction": "반전: 그래도 문서가 돌아옴",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "toneup",
+      "emotion_intensity": 0.6
+    }
+  },
+  {
+    "source_lines": [
+      23,
+      24
+    ],
+    "role": "uncertainty_limit",
+    "intended_focus_not_spoken_instruction": "한계: 점수만으로 단정 불가, 검색≠근거, 보류",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1.0
+    }
+  },
+  {
+    "source_lines": [
+      25,
+      26
+    ],
+    "role": "balanced_conclusion",
+    "intended_focus_not_spoken_instruction": "훅 회수 + 정리 한 번",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "normal",
+      "emotion_intensity": 1.0
+    }
+  }
+]

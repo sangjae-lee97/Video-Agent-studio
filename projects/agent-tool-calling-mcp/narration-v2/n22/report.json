@@ -1,0 +1,13 @@
+{
+  "duration_seconds": 5.952,
+  "request_seconds": 1.024,
+  "sample_rate": 44100,
+  "tempo": 1.05,
+  "tts_segments": 1,
+  "chars": 55,
+  "peak_pcm16": 29935,
+  "clipped_samples": 0,
+  "sha256": "4cb9de4732892907eebb5937e91de42af829c9aa5e6dec61675ec58a79b5164c",
+  "synthesis_requests": 1,
+  "listening_review": "pending"
+}

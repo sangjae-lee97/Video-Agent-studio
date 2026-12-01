@@ -1,0 +1,15 @@
+[
+  {
+    "source_lines": [
+      1,
+      1
+    ],
+    "role": "key_result",
+    "intended_focus_not_spoken_instruction": "느낌표 제거(1:57)",
+    "prompt": {
+      "emotion_type": "preset",
+      "emotion_preset": "toneup",
+      "emotion_intensity": 0.6
+    }
+  }
+]

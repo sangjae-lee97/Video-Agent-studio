@@ -1,0 +1,22 @@
+{
+  "segments": [
+    {
+      "type": "tts",
+      "voice_id": "tc_68257f68bc6e3c161ab5078d",
+      "model": "ssfm-v31",
+      "language": "kor",
+      "text": "인자도 따집니다. 정수가 와야 할 자리에 트루가 오면, 제이슨 문법은 멀쩡해도 거부합니다. 파이썬에선 트루가 정수 검사를 통과할 수 있거든요.",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 0.8
+      },
+      "output": {
+        "audio_format": "wav",
+        "audio_tempo": 1.05,
+        "audio_pitch": 0,
+        "target_lufs": -18
+      }
+    }
+  ]
+}

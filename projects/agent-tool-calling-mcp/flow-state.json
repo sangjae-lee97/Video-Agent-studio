@@ -1,0 +1,91 @@
+{
+ "project": "agent-tool-calling-mcp",
+ "updated": "2026-12-01",
+ "current_step": "완성본 전달(v2 모션 = 주방 세트), 사용자 시청 검토 대기",
+ "scenes": {
+  "F01": {
+   "status": "used_in_final",
+   "edit_range": "0.00–7.90",
+   "received": "2026-12-01",
+   "adopted_take": "Ticket_printer_and_plate_9eece6db",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F01_1080p.mp4",
+   "sha256": "16d7145703bfee4b753a45b446cf152e6dd760b4ef09d293a3c52b35ecc6ebb1",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 2.958·5.458초(요청 2.9·5.4). 샷1 티켓 \"12 + 30\" 판독, 샷2 3.3초부터 접시 \"42\" 판독, 샷3 불 꺼진 조리 라인. 얼굴 없음. 오디오 트랙 있음(사용 안 함).",
+   "edit_fix": "① 전 구간 우하단 반짝이 워터마크(약 x1700–1780, y860–940) 제거 ② 샷1(0–70프레임) 티켓의 위쪽 \"12 + 30\" 중복 줄과 \"8 cm\"·\"8 (cm)\"·\"Tickel:\"·\"Tartur127\"·\"(Sicket 1N TCU72)\" 지움(종이 질감으로 덮기), 아래 \"12 + 30\" 한 줄만 남김",
+   "fixed": "media/flow/fixed/F01_1080p.mp4"
+  },
+  "F02": {
+   "status": "used_in_final",
+   "edit_range": "19.50–25.70",
+   "received": "2026-12-01",
+   "adopted_take": "Server_printing_order_ticket_8f0d3364",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F02_1080p.mp4",
+   "sha256_prefix": "99b2ff2633fd1228",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 2.458·4.833초. 샷2 add_numbers → a = 12 → b = 30 순서 인쇄, 샷3 레일 티켓 판독",
+   "edit_fix": "샷1(0–58프레임) 왼쪽 위에 홀 직원 얼굴 아래쪽이 잠깐 보임 → 1.18배 확대(오른쪽 아래 기준)로 잘라냄. 워터마크 제거",
+   "fixed": "media/flow/fixed/F02_1080p.mp4"
+  },
+  "F03": {
+   "status": "used_in_final",
+   "edit_range": "32.50–39.35",
+   "received": "2026-12-01",
+   "adopted_take": "Chef_reading_ticket_in_kitchen_88120326",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F03_1080p.mp4",
+   "sha256_prefix": "595d0fa0cb658dd8",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 2.458·4.458초. 샷2 검수 담당이 티켓을 램프 아래 확인, 샷3 \"허용 목록\" 카드(add_numbers, find_notice) 판독·손가락이 add_numbers를 짚음. 티켓을 카드 옆에 대지는 않음(카드만 짚음) — 의미 유지",
+   "edit_fix": "샷1 레일 티켓 아래 작은 글자(판독 불가 수준)는 그대로. 워터마크 제거",
+   "fixed": "media/flow/fixed/F03_1080p.mp4"
+  },
+  "F04": {
+   "status": "used_in_final",
+   "edit_range": "56.38–63.78",
+   "received": "2026-12-01",
+   "adopted_take": "Terminals_in_restaurant_kitchen_eb27f1ef",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F04_1080p.mp4",
+   "sha256_prefix": "0d0c4ed353741d21",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 1.958·5.042초. 샷2 라벨 제품 검색·재고 조회·배송 조회 판독, 샷3 뒤쪽 제각각 케이블·어댑터 엉킴. 얼굴은 램프·티켓에 가려짐",
+   "edit_fix": "워터마크 제거",
+   "fixed": "media/flow/fixed/F04_1080p.mp4"
+  },
+  "F05": {
+   "status": "used_in_final",
+   "edit_range": "88.30–93.79",
+   "received": "2026-12-01",
+   "adopted_take": "Chef_lifting_cloche_revealing_28f39512",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F05_1080p.mp4",
+   "sha256_prefix": "ed8efbf147681a6a",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 1.75·3.0초. 클로슈 접시 도착 → 뚜껑 들기 → 빈 접시 위 빨간 태그 \"isError: true\" 판독",
+   "edit_fix": "샷1 오른쪽 위 램프 뒤로 사람 옆얼굴 일부(작음) — 그대로 둠. 워터마크 제거",
+   "fixed": "media/flow/fixed/F05_1080p.mp4"
+  },
+  "F06": {
+   "status": "used_in_final",
+   "edit_range": "93.79–99.19",
+   "received": "2026-12-01",
+   "adopted_take": "Chef_organizing_labeled_containe_4ef294c1",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F06_1080p.mp4",
+   "sha256_prefix": "97179dc6c5d2c745",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 2.458·3.917초. 스윙 도어 → 창고 통로 → 통 하나 더 넣기, 라벨 \"0.12 -0.53 0.88\" 판독",
+   "edit_fix": "워터마크 제거",
+   "fixed": "media/flow/fixed/F06_1080p.mp4"
+  },
+  "F07": {
+   "status": "used_in_final",
+   "edit_range": "118.82–125.10",
+   "received": "2026-12-01",
+   "adopted_take": "Chef_organizing_containers_in_d5f55eec",
+   "upscaled_1080p": true,
+   "raw": "media/flow/F07_1080p.mp4",
+   "sha256_prefix": "1b5af7213ac14b7b",
+   "check": "1920×1080 24fps 190프레임 7.917초. 샷 전환 2.125·4.292초. 샷1 \"제주도 관광 명소\" 판독, 샷2 통을 쟁반에 담음, 샷3 패스에서 라벨 무선 네트워크·용지 걸림·양면 인쇄 판독",
+   "edit_fix": "샷3 티켓 아래 작은 의미 없는 글자 흐림. 워터마크 제거",
+   "fixed": "media/flow/fixed/F07_1080p.mp4"
+  }
+ }
+}

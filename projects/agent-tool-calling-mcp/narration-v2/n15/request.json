@@ -1,0 +1,22 @@
+{
+  "segments": [
+    {
+      "type": "tts",
+      "voice_id": "tc_68257f68bc6e3c161ab5078d",
+      "model": "ssfm-v31",
+      "language": "kor",
+      "text": "착각하기 쉬운 점이 있죠. 엠씨피는 에이아이 모델이 아닙니다. 엠씨피로 통신해도, 모델 호출은 영 번일 수 있죠.",
+      "prompt": {
+        "emotion_type": "preset",
+        "emotion_preset": "normal",
+        "emotion_intensity": 1.0
+      },
+      "output": {
+        "audio_format": "wav",
+        "audio_tempo": 1.05,
+        "audio_pitch": 0,
+        "target_lufs": -18
+      }
+    }
+  ]
+}

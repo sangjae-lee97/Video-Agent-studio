@@ -1,0 +1,15 @@
+[
+  {
+    "source_lines": [
+      1,
+      1
+    ],
+    "role": "opening_question",
+    "intended_focus_not_spoken_instruction": "에이아이가 발음 수정(사용자 청취 6–7초)",
+    "prompt": {
+      "emotion_type": "smart",
+      "previous_text": "AI 비서에게 십이 더하기 삼십을 물었습니다. 계산 결과는, 사십이입니다.",
+      "next_text": "언어 모델은 글을 만들 뿐입니다. 계산하겠다고 말해도, 계산 함수가 실행되진 않습니다.\n그래서 쓰는 게 툴 콜링입니다. 모델에게 도구의 이름과 입력 형식을 알려 주는 거죠."
+    }
+  }
+]

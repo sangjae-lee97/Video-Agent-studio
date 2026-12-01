@@ -1,0 +1,10 @@
+{
+ "from": "narration/narration.wav",
+ "source_sha256": "8045a13111b437fe03a0322f056dc37c37c87db12b0784874ab66922bb523506",
+ "start_seconds": 123.806,
+ "end_seconds": 150.129,
+ "lines": [
+  23,
+  26
+ ]
+}
