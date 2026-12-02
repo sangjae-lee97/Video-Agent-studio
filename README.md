@@ -2,6 +2,8 @@
 
 > **처음 받으셨다면** → [처음 시작하기 (설치 · Claude 연결 · Typecast PowerShell 실행 · Google Flow 설정)](docs/SETUP_GUIDE.md)
 
+Typecast 기본 키와 예비 키는 루트 `.env`에 설정합니다. 공통 합성 도구는 기본 키의 크레딧이 부족하면 예비 키로 한 번 전환합니다.
+
 주제 하나에서 **재미있는 약 2분 30초 한국어 지식 영상**을 만드는 프로젝트입니다. 모든 분야를 다루며 Google Flow 웹 영상과 모션그래픽을 혼합합니다.
 
 > **현재 결과** · [게시 영상(YouTube)](https://www.youtube.com/watch?v=b8K9VsvDLNQ) (완성 MP4·썸네일은 로컬 `projects/pfa-pilot/renders/`에만 있고 저장소에는 없음) · [공통 자막 프로그램](scripts/apply_captions.py) · [검증 및 재현 기록](projects/pfa-pilot/README.md).

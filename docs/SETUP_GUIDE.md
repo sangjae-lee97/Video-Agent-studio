@@ -41,6 +41,8 @@ cd C:\dev\Video-Agent-studio
 
 그다음 `.env`를 메모장으로 열어 `TYPECAST_API_KEY=` 뒤에 키를 넣는다. **키를 채팅창에 붙여 넣지 않는다.**
 
+예비 Typecast 키가 있으면 같은 파일의 `TYPECAST_API_KEY_FALLBACK=` 뒤에 입력한다. 각 합성은 기본 키부터 시작한다. Typecast가 해당 요청에 필요한 크레딧 부족(HTTP 402)을 반환하면 예비 키로 같은 원고를 한 번 보낸다. 두 키가 같은 잔액을 공유하면 전환 후에도 크레딧이 부족할 수 있다.
+
 ## 3. 에이전트 연결 (Claude Cowork 기준)
 
 1. Claude 데스크톱 앱에서 새 작업을 열고 **폴더 추가**로 `C:\dev\Video-Agent-studio`를 연결한다.
@@ -63,7 +65,7 @@ cd C:\dev\Video-Agent-studio
 .\projects\<편명>\narration\run_narration.ps1
 ```
 
-요청은 한 번만 보내고 실패해도 자동 재시도하지 않는다(이중 과금 방지). 이미 `narration.wav`나 `request-started.json`이 있으면 실행을 거부한다. 끝나면 에이전트에게 “실행했어”라고 알리면 정렬·보정부터 이어서 한다. 자동 정렬이 실패하면(ASR이 문장 끝 단어를 잘못 들은 경우) 에이전트가 단어 시각을 다시 뽑아 수동으로 맞춘다.
+등록한 키가 모두 크레딧 부족으로 거절된 경우 잔액 보충이나 키 등록 후 같은 폴더에서 다시 실행할 수 있다. 통신 오류와 시간 초과 등 처리 여부가 불확실한 실패는 중복 과금을 막기 위해 중단한다. 이미 `narration.wav`나 `request-started.json`이 있으면 실행을 거부한다. 끝나면 에이전트에게 “실행했어”라고 알리면 정렬·보정부터 이어서 한다. 자동 정렬이 실패하면(ASR이 문장 끝 단어를 잘못 들은 경우) 에이전트가 단어 시각을 다시 뽑아 수동으로 맞춘다.
 
 **B. 허용 도메인에 추가**
 claude.ai 웹 → 설정 → Capabilities에서 `api.typecast.ai`를 허용한다(팀/엔터프라이즈는 조직 관리자가 Organization settings → Capabilities에서). 새 작업부터 에이전트가 직접 합성할 수 있다.
